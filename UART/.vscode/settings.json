@@ -1,0 +1,4 @@
+{
+    "idf.portWin": "COM9",
+    "cmake.sourceDirectory": "C:/Users/PC/Desktop/IOT/SerialCommunication/UART/STM32_ESP32_UART/cmake/stm32cubemx"
+}

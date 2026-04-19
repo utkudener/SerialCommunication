@@ -1,0 +1,21 @@
+16:36:23 **** Incremental Build of configuration Debug for project UART_STM32 ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "UART_STM32.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\PC\Desktop\IOT\SerialCommunication\UART_STM32\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_STM32.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_STM32.elf
+ 
+arm-none-eabi-size  UART_STM32.elf 
+arm-none-eabi-objdump -h -S UART_STM32.elf  > "UART_STM32.list"
+   text	   data	    bss	    dec	    hex	filename
+  11056	     96	   2080	  13232	   33b0	UART_STM32.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_STM32.list
+ 
+16:36:25 **** Incremental Build of configuration Debug for project UART_STM32 ****
+make -j12 all 
+arm-none-eabi-size  UART_STM32.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11056	     96	   2080	  13232	   33b0	UART_STM32.elf
+Finished building: default.size.stdout
+ 
