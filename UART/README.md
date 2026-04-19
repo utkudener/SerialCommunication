@@ -35,4 +35,4 @@ To ensure both architectures speak the exact same language, the following config
 
 When the system is running, the STM32 packages and transmits data every 2 seconds. The following logs can be observed in the ESP32 terminal with millisecond precision:
 
-![Terminal Output](ExampleOfOutput.png)
+![Terminal Output](UART/UART_STM32/ExampleOfOutput.png)
